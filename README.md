@@ -1,3 +1,5 @@
+**Language:** English | [Русский](README.ru.md)
+
 # Ulanzi D200X — CareUEyes Direct Control
 
 Direct brightness and color temperature control plugin for **Ulanzi D200X** via Win32 API (without hotkeys).
@@ -15,5 +17,5 @@ Direct brightness and color temperature control plugin for **Ulanzi D200X** via 
 
 ## Installation
 1. Download `com.custom.careueyes.ulanziPlugin.zip` from **Releases**.
-2. Extract `com.custom.careueyes.ulanziPlugin` to `%APPDATA%\Ulanzi\UlanziDeck\Plugins\`.
+2. Extract `com.custom.careueyes.ulanziPlugin` to `AppData\Roaming\Ulanzi\UlanziDeck\Plugins\` (or `%APPDATA%\Ulanzi\UlanziDeck\Plugins\`).
 3. Restart **Ulanzi Studio**.
