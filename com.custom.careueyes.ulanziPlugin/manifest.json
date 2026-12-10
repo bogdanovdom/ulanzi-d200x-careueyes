@@ -1,0 +1,49 @@
+{
+  "Version": "1.1.0",
+  "Author": "Custom",
+  "Name": "CareUEyes Control",
+  "Description": "Direct CareUEyes brightness and color temperature control",
+  "Icon": "resources/icon.png",
+  "Category": "CareUEyes",
+  "CategoryIcon": "resources/icon.png",
+  "CodePath": "app.js",
+  "Type": "JavaScript",
+  "UUID": "com.custom.careueyes",
+  "Actions": [
+    {
+      "Name": "CareUEyes Brightness",
+      "Icon": "resources/brightness.png",
+      "state": 0,
+      "States": [{ "Name": "normal", "Image": "resources/brightness.png" }],
+      "Controllers": ["Encoder"],
+      "Encoder": { "layout": "$UA1" },
+      "Tooltip": "Adjust CareUEyes Brightness",
+      "SupportedInMultiActions": false,
+      "UUID": "com.custom.careueyes.brightness"
+    },
+    {
+      "Name": "CareUEyes Temperature",
+      "Icon": "resources/temp.png",
+      "state": 0,
+      "States": [{ "Name": "normal", "Image": "resources/temp.png" }],
+      "Controllers": ["Encoder"],
+      "Encoder": { "layout": "$UA1" },
+      "Tooltip": "Adjust CareUEyes Temperature",
+      "SupportedInMultiActions": false,
+      "UUID": "com.custom.careueyes.temperature"
+    },
+    {
+      "Name": "CareUEyes Sync (Both)",
+      "Icon": "resources/sync.png",
+      "state": 0,
+      "States": [{ "Name": "normal", "Image": "resources/sync.png" }],
+      "Controllers": ["Encoder"],
+      "Encoder": { "layout": "$UA1" },
+      "Tooltip": "Adjust Brightness and Temperature together",
+      "SupportedInMultiActions": false,
+      "UUID": "com.custom.careueyes.sync"
+    }
+  ],
+  "OS": [{ "Platform": "windows", "MinimumVersion": "10" }],
+  "Software": { "MinVersion": "2.1.0" }
+}

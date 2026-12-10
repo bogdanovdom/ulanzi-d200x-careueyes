@@ -1,0 +1,17 @@
+{
+  "Name": "CareUEyes Control",
+  "Category": "CareUEyes",
+  "Description": "Direct CareUEyes brightness and temperature control",
+  "com.custom.careueyes.brightness": {
+    "Name": "CareUEyes Brightness",
+    "Tooltip": "Adjust CareUEyes Brightness"
+  },
+  "com.custom.careueyes.temperature": {
+    "Name": "CareUEyes Temperature",
+    "Tooltip": "Adjust CareUEyes Temperature"
+  },
+  "com.custom.careueyes.sync": {
+    "Name": "CareUEyes Sync (Both)",
+    "Tooltip": "Adjust Brightness and Temperature together"
+  }
+}

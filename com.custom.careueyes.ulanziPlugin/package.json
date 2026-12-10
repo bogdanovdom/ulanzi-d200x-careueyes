@@ -1,0 +1,9 @@
+{
+  "name": "ulanzi-d200x-careueyes",
+  "version": "1.1.0",
+  "description": "Direct CareUEyes brightness and color temperature control plugin for Ulanzi D200X",
+  "main": "app.js",
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
